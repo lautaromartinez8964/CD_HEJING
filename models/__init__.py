@@ -65,6 +65,12 @@ def list_models():
 from .Unet_Densenet import ModelDenseNet_CD
 MODEL_REGISTRY["DenseNet_UNet"] = ModelDenseNet_CD
 
+# 导入 FC-Siam-diff 孪生网络模型
+from .SiamUNet_diff import SiamUNet_diff
+MODEL_REGISTRY["FC_Siam_diff"] = SiamUNet_diff
+
+
+
 # ============ 添加新模型示例 ============
 # 
 # 方式1: 直接在这里注册
